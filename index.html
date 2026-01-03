@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlobeTrotter | Dashboard</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: #f4f6f8;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: #1e88e5;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      padding: 30px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .card h2 {
+      margin-top: 0;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #1e88e5;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 5px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn.secondary {
+      background: #43a047;
+    }
+
+    .trip-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .trip-card {
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 15px;
+    }
+
+    .trip-card h3 {
+      margin: 0 0 8px;
+    }
+
+    .trip-card p {
+      margin: 4px 0;
+      font-size: 14px;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #e0e0e0;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🌍 GlobeTrotter</h1>
+    <nav>
+      <a href="#">Dashboard</a>
+      <a href="#">My Trips</a>
+      <a href="login.html">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container">
+
+    <!-- Welcome Card -->
+    <div class="card">
+      <h2>Welcome to GlobeTrotter 👋</h2>
+      <p>Plan, organize, and manage your personalized travel itineraries.</p>
+      <a class="btn" href="#create-trip">Plan New Trip</a>
+    </div>
+
+    <!-- My Trips -->
+    <div class="card">
+      <h2>My Trips</h2>
+      <div class="trip-list">
+        <div class="trip-card">
+          <h3>Paris Getaway</h3>
+          <p>Dates: 10 Jun – 15 Jun</p>
+          <p>Cities: Paris</p>
+          <a class="btn secondary" href="#">View</a>
+        </div>
+
+        <div class="trip-card">
+          <h3>Europe Tour</h3>
+          <p>Dates: 01 Aug – 20 Aug</p>
+          <p>Cities: Rome, Paris, Berlin</p>
+          <a class="btn secondary" href="#">View</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Create Trip -->
+    <div class="card" id="create-trip">
+      <h2>Create New Trip</h2>
+      <form>
+        <label>Trip Name</label>
+        <input type="text" placeholder="Enter trip name" />
+
+        <label>Start Date</label>
+        <input type="date" />
+
+        <label>End Date</label>
+        <input type="date" />
+
+        <label>Description</label>
+        <textarea rows="4" placeholder="Describe your trip"></textarea>
+
+        <br /><br />
+        <button class="btn" type="submit">Save Trip</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 GlobeTrotter | Personalized Travel Planning
+  </footer>
+
+</body>
+</html>
